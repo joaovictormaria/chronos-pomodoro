@@ -1,73 +1,44 @@
-# React + TypeScript + Vite
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:7aa2f7&height=200&section=header&text=Chronos%20Pomodoro&fontSize=46&fontColor=70a5fd&fontAlignY=36&desc=Foco%20e%20produtividade%20com%20a%20t%C3%A9cnica%20Pomodoro&descSize=16&descAlignY=56" alt="Chronos Pomodoro" />
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://img.shields.io/badge/status-em_desenvolvimento-e0af68?style=for-the-badge&labelColor=1a1b27" alt="Em desenvolvimento" />
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  <img src="https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-1a1b27?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ⏱️ Sobre
 
-## React Compiler
+O **Chronos Pomodoro** é um timer baseado na **técnica Pomodoro**: ciclos de foco de 25 minutos intercalados com pausas curtas e longas, para estudar e trabalhar com mais concentração.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+> 🚧 **Projeto em desenvolvimento.** A estrutura com React + TypeScript + Vite está pronta e as funcionalidades estão sendo construídas.
 
-## Expanding the ESLint configuration
+## 🗺️ Roadmap
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- [x] Configuração do projeto (React 19, TypeScript, Vite, ESLint, Prettier)
+- [ ] Timer com ciclos de foco, pausa curta e pausa longa
+- [ ] Iniciar, pausar e reiniciar o ciclo
+- [ ] Aviso sonoro e notificação ao fim de cada ciclo
+- [ ] Configuração dos tempos de cada etapa
+- [ ] Histórico de ciclos concluídos
+- [ ] Tema claro e escuro
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ▶️ Como rodar
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/joaovictormaria/chronos-pomodoro.git
+cd chronos-pomodoro
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+<p align="center">Feito com 💙 por <a href="https://github.com/joaovictormaria">João Victor</a></p>
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:1a1b27,100:0d1117&height=100&section=footer" alt="Rodapé" />
+</p>
